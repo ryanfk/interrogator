@@ -1,0 +1,11 @@
+{
+  "name": "src",
+  "version": "1.0.0",
+  "dependencies": {
+    "jquery": {
+      "version": "2.2.3",
+      "from": "jquery@latest",
+      "resolved": "https://registry.npmjs.org/jquery/-/jquery-2.2.3.tgz"
+    }
+  }
+}

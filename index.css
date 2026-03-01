@@ -1,0 +1,175 @@
+/*--------------------  Interrogator Styling --------------*/
+
+h1{
+    text-align: center;
+}
+
+button{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    padding: 20px 60px 20px 60px;
+    margin: 5px;
+}
+
+#buttons{
+    text-align: center;
+}
+
+.unit{
+    background-color: white;
+    padding: 20px;
+}
+
+.question{
+    font-size: 20px;
+}
+
+.option {
+    background-color: white;
+    padding: 10px;
+    border: 2px solid black;
+    list-style-type: none;
+    margin: 5px 5px 5px 5px;
+}
+
+.option:hover{
+    border-color: dodgerblue;
+    box-shadow: 7px 5px 5px #888888;
+    padding: 15px 10px 15px 10px;
+    margin-bottom: 5px;
+}
+
+.finalMessage{
+    text-align: center;
+    font-size: 30px;
+}
+
+
+/*------------------------- Plan Interrogation Styling --------------------*/
+
+textarea{
+    resize: vertical;
+    border-radius: 2px;
+}
+
+#home{
+    border: none;
+    padding: 0px;
+    margin: 0px;
+    font-size: 30px;
+    text-align: center;
+}
+
+#unitForm{
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 25px;
+    margin: 50px;
+}
+
+#nameInputContainer{
+    margin: 10px 0 0 0;
+}
+
+#nameInput{
+    width: 20%;
+    height: 30px;
+    margin: 5px 0px 5px 5px;
+}
+
+#questionContainer{
+    background-color: whitesmoke;
+    border: 2px solid black;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#questionInput{
+    width: 75%;
+    height: 30px;
+    margin: 5px 0px 5px 5px;
+}
+
+#optionInput{
+    width: 75%;
+    height: 30px;
+    margin: 5px 0px 5px 5px;
+}
+
+#optionUserDescriptionInput{
+    width: 35%;
+    height: 30px;
+    margin: 5px 0px 5px 30px;
+}
+
+#optionTechDescriptionInput{
+    width: 35%;
+    height: 30px;
+    margin: 5px 0px 5px 30px;
+}
+
+#addOption{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    padding: 5px;
+    margin: 5px;
+}
+
+#addQuestion{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    padding: 5px;
+    margin: 5px;
+}
+
+#submit{
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    padding: 5px;
+    margin: 5px;
+}
+
+#descriptionIcon{
+    margin-left: 10px;
+}
+
+
+/*------------------------- Home Styling --------------------*/
+
+#interrogationsList {
+    text-align: center;
+    list-style: none;
+}
+
+#interrogationsList li{
+    margin: 10px;
+    border: 2px solid black;
+}
+
+#interrogationsList li:hover{
+    box-shadow: 7px 5px 5px #888888;
+}
+
+#name{
+    padding: 0px 20px 0px 20px;
+}
+
+#take{
+    padding: 0px 20px 0px 20px;
+}
+
+#take:hover{
+    border: 2px solid dodgerblue;
+}
+
+#edit{
+    padding: 0px 20px 0px 20px;
+}
+
+#edit:hover{
+    border: 2px solid dodgerblue;
+}

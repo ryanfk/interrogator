@@ -1,0 +1,15 @@
+{
+  "name": "src",
+  "version": "1.0.0",
+  "description": "This project will provide a means for asking the user cascading questions and will save the responses at each point. ",
+  "main": "index.js",
+  "dependencies": {
+    "jquery": "^2.2.3"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Ryan Fiust-Klink",
+  "license": "ISC"
+}
